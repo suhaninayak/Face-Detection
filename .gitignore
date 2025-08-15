@@ -1,0 +1,38 @@
+# Python cache
+
+**pycache**/
+\*.pyc
+\*.pyo
+\*.pyd
+
+# Virtual environment
+
+venv/
+.env/
+
+# IDE settings
+
+.vscode/
+.spyproject/
+.idea/
+
+# OS files
+
+.DS\_Store
+Thumbs.db
+
+# Data and models
+
+clean data/
+images/
+\*.h5
+\*.model
+
+# Logs
+
+\*.log
+
+# Temporary files
+
+\*.tmp
+\*.temp
